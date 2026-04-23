@@ -1,0 +1,23 @@
+{
+    "workbench.colorCustomizations": {
+        "[Default Dark Modern]": {
+            "tab.activeBorderTop": "#00FF00",
+            "tab.unfocusedActiveBorderTop": "#00FF0088",
+            "textCodeBlock.background": "#00000055"
+        },
+        "editor.wordHighlightStrongBorder": "#FF6347",
+        "editor.wordHighlightBorder": "#FFD700",
+        "editor.selectionHighlightBorder": "#A9A9A9",
+        "activityBar.background": "#032F03",
+        "titleBar.activeBackground": "#044104",
+        "titleBar.activeForeground": "#EFFEEF",
+        "titleBar.inactiveBackground": "#032F03",
+        "titleBar.inactiveForeground": "#EFFEEF",
+        "statusBar.background": "#032F03",
+        "statusBar.foreground": "#EFFEEF",
+        "statusBar.debuggingBackground": "#032F03",
+        "statusBar.debuggingForeground": "#EFFEEF",
+        "statusBar.noFolderBackground": "#032F03",
+        "statusBar.noFolderForeground": "#EFFEEF"
+    }
+}
